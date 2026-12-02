@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T06:20-03:00",
+  "atualizadoEm": "2026-12-02T14:45-03:00",
   "fonte": "Banco Central (SGS e Focus) e Tesouro Transparente",
   "selic": 13.75,
   "cdi": 13.65,
@@ -44,51 +44,51 @@
   ],
   "produtos": {
     "tselic": {
-      "taxa": 0.11,
+      "taxa": 0.12,
       "fonte": "Tesouro Transparente",
-      "data": "2026-11-30"
+      "data": "2026-12-01"
     },
     "pre32": {
-      "taxa": 14.09,
+      "taxa": 14.1,
       "fonte": "Tesouro Transparente",
-      "data": "2026-11-30"
+      "data": "2026-12-01"
     },
     "pre29": {
-      "taxa": 13.72,
+      "taxa": 13.6,
       "fonte": "Tesouro Transparente",
-      "data": "2026-11-30"
+      "data": "2026-12-01"
     },
     "ipca40": {
-      "taxa": 7.2,
+      "taxa": 7.21,
       "fonte": "Tesouro Transparente",
-      "data": "2026-11-30"
+      "data": "2026-12-01"
     },
     "ipca32": {
-      "taxa": 7.44,
+      "taxa": 7.51,
       "fonte": "Tesouro Transparente",
-      "data": "2026-11-30"
+      "data": "2026-12-01"
     },
     "ipca37s": {
-      "taxa": 7.33,
+      "taxa": 7.36,
       "fonte": "Tesouro Transparente",
-      "data": "2026-11-30"
+      "data": "2026-12-01"
     },
     "ipca45s": {
-      "taxa": 7.22,
+      "taxa": 7.25,
       "fonte": "Tesouro Transparente",
-      "data": "2026-11-30"
+      "data": "2026-12-01"
     },
     "pre37s": {
-      "taxa": 14.2,
+      "taxa": 14.23,
       "fonte": "Tesouro Transparente",
-      "data": "2026-11-30"
+      "data": "2026-12-01"
     }
   },
   "status": {
     "selic": "ok",
     "cdi": "ok",
     "ipca": "ok",
-    "tr": "ok",
+    "tr": "falhou: HTTPError",
     "focus": "ok",
     "tesouro": "ok"
   }
