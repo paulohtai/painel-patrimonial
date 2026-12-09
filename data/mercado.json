@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T19:35-03:00",
+  "atualizadoEm": "2026-12-09T04:01-03:00",
   "fonte": "Banco Central (SGS e Focus) e Tesouro Transparente",
   "selic": 13.75,
   "cdi": 13.65,
@@ -88,7 +88,7 @@
     "selic": "ok",
     "cdi": "ok",
     "ipca": "ok",
-    "tr": "ok",
+    "tr": "falhou: HTTPError",
     "focus": "ok",
     "tesouro": "ok"
   }
