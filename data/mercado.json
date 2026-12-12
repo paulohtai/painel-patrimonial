@@ -1,10 +1,10 @@
 {
-  "atualizadoEm": "2026-12-11T08:43-03:00",
+  "atualizadoEm": "2026-12-12T01:27-03:00",
   "fonte": "Banco Central (SGS e Focus) e Tesouro Transparente",
   "selic": 13.75,
   "cdi": 13.65,
-  "ipca12m": 4.63,
-  "ipcaRef": "out/26",
+  "ipca12m": 4.82,
+  "ipcaRef": "nov/26",
   "focusIpca": 5.18,
   "focusSelic": 13.75,
   "focusAno": 2026,
