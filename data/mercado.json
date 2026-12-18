@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T22:39-03:00",
+  "atualizadoEm": "2026-12-18T13:53-03:00",
   "fonte": "Banco Central (SGS e Focus) e Tesouro Transparente",
   "selic": 13.75,
   "cdi": 13.65,
@@ -8,7 +8,7 @@
   "focusIpca": 5.2,
   "focusSelic": 13.75,
   "focusAno": 2026,
-  "tr": 0.1689,
+  "tr": 0.1417,
   "proxCopom": "27/01",
   "ata": "10/11",
   "notasRef": "novembro de 2026",
@@ -46,42 +46,42 @@
     "tselic": {
       "taxa": 0.11,
       "fonte": "Tesouro Transparente",
-      "data": "2026-12-16"
+      "data": "2026-12-17"
     },
     "pre32": {
-      "taxa": 14.17,
+      "taxa": 14.09,
       "fonte": "Tesouro Transparente",
-      "data": "2026-12-16"
+      "data": "2026-12-17"
     },
     "pre29": {
-      "taxa": 13.71,
+      "taxa": 13.66,
       "fonte": "Tesouro Transparente",
-      "data": "2026-12-16"
+      "data": "2026-12-17"
     },
     "ipca40": {
-      "taxa": 7.19,
+      "taxa": 7.08,
       "fonte": "Tesouro Transparente",
-      "data": "2026-12-16"
+      "data": "2026-12-17"
     },
     "ipca32": {
-      "taxa": 7.56,
+      "taxa": 7.5,
       "fonte": "Tesouro Transparente",
-      "data": "2026-12-16"
+      "data": "2026-12-17"
     },
     "ipca37s": {
-      "taxa": 7.39,
+      "taxa": 7.3,
       "fonte": "Tesouro Transparente",
-      "data": "2026-12-16"
+      "data": "2026-12-17"
     },
     "ipca45s": {
-      "taxa": 7.2,
+      "taxa": 7.14,
       "fonte": "Tesouro Transparente",
-      "data": "2026-12-16"
+      "data": "2026-12-17"
     },
     "pre37s": {
-      "taxa": 14.32,
+      "taxa": 14.25,
       "fonte": "Tesouro Transparente",
-      "data": "2026-12-16"
+      "data": "2026-12-17"
     }
   },
   "status": {
