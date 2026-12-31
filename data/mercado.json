@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-30T15:40-03:00",
+  "atualizadoEm": "2026-12-30T23:57-03:00",
   "fonte": "Banco Central (SGS e Focus) e Tesouro Transparente",
   "selic": 13.75,
   "cdi": 13.65,
@@ -8,7 +8,7 @@
   "focusIpca": 5.21,
   "focusSelic": 13.75,
   "focusAno": 2026,
-  "tr": 0.1705,
+  "tr": 0.1707,
   "proxCopom": "27/01",
   "ata": "10/11",
   "notasRef": "novembro de 2026",
@@ -88,7 +88,7 @@
     "selic": "ok",
     "cdi": "ok",
     "ipca": "ok",
-    "tr": "falhou: HTTPError",
+    "tr": "ok",
     "focus": "ok",
     "tesouro": "ok"
   }
